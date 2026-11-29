@@ -387,5 +387,40 @@
     ]
    }
   ]
+ },
+ {
+  "id": "pitstop",
+  "t": "pit stop demo v1",
+  "type": "Сингл",
+  "y": 2026,
+  "dt": "2026-11-19",
+  "a": "Kai Angel",
+  "tr": [
+   "pit stop demo v1"
+  ],
+  "au": [
+   null
+  ],
+  "lf": [
+   [
+    -4.3,
+    10.8
+   ]
+  ],
+  "cover": "https://raw.githubusercontent.com/awkward7777/viperr-clips/main/covers/pitstop.jpg",
+  "h": 157,
+  "cr": [
+   {
+    "d": 192,
+    "a": [
+     "Kai Angel"
+    ],
+    "p": [
+     "htpf",
+     "16yrold"
+    ]
+   }
+  ],
+  "un": true
  }
 ]
