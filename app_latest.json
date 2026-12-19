@@ -1,1 +1,7 @@
-{"version":"1.0.251"}
+{
+ "version": "1.0.253",
+ "notes": "Итоги года: 12 анимированных страниц с новыми моментами.\nПоиск: плитки с обложками релизов.\nОкно обновления теперь внутри приложения, без перехода на GitHub.",
+ "notes_en": "Year Replay: 12 animated pages with new moments.\nSearch: tiles with release covers.\nThe update window now lives inside the app, no jump to GitHub.",
+ "sha256": "53b49d3bebfe127888189a8f054ae437b061cea7de50af4b3e6f98cc66cedf42",
+ "size": 9306964
+}
