@@ -1,7 +1,7 @@
 {
- "version": "1.0.253",
- "notes": "Итоги года: 12 анимированных страниц с новыми моментами.\nПоиск: плитки с обложками релизов.\nОкно обновления теперь внутри приложения, без перехода на GitHub.",
- "notes_en": "Year Replay: 12 animated pages with new moments.\nSearch: tiles with release covers.\nThe update window now lives inside the app, no jump to GitHub.",
- "sha256": "53b49d3bebfe127888189a8f054ae437b061cea7de50af4b3e6f98cc66cedf42",
- "size": 9306964
+ "version": "1.0.258",
+ "notes": "Радио в духе Apple Music: без плиток, которые уже есть в Поиске, карточки без анимации. Станция года заканчивается, когда в ней прозвучали все треки.\nБиблиотека: «Недавние», «Клипы», «Для вас» и «Сообщество» оформлены как «Скачано».\nИсправлен сбой при запуске службы воспроизведения.",
+ "notes_en": "Radio in the Apple Music spirit: no tiles that Search already has, cards without animation. A year station ends once all of its tracks have played.\nLibrary: Recent, Music videos, For you and Community now look like Downloaded.\nFixed a crash when the playback service starts.",
+ "sha256": "77eca23b2b18a0609de25aeb14694542df9c70def8eda0bb3959242ba5374e46",
+ "size": 9323348
 }
