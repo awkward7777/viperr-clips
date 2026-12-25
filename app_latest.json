@@ -1,7 +1,7 @@
 {
- "version": "1.0.258",
- "notes": "Радио в духе Apple Music: без плиток, которые уже есть в Поиске, карточки без анимации. Станция года заканчивается, когда в ней прозвучали все треки.\nБиблиотека: «Недавние», «Клипы», «Для вас» и «Сообщество» оформлены как «Скачано».\nИсправлен сбой при запуске службы воспроизведения.",
- "notes_en": "Radio in the Apple Music spirit: no tiles that Search already has, cards without animation. A year station ends once all of its tracks have played.\nLibrary: Recent, Music videos, For you and Community now look like Downloaded.\nFixed a crash when the playback service starts.",
- "sha256": "77eca23b2b18a0609de25aeb14694542df9c70def8eda0bb3959242ba5374e46",
- "size": 9323348
+ "version": "1.0.259",
+ "notes": "Библиотека: «Треки», «Дискография», «Артисты» и «Плейлисты» оформлены как «Скачано», с поиском внутри раздела.\nПоиск: под плитками больше нет подписей с числами, вход в поиск стал плавным.\nМини-плеер: у обложки появился воздух слева и по краям.",
+ "notes_en": "Library: Tracks, Discography, Artists and Playlists now look like Downloaded, with search inside each section.\nSearch: no count lines under the tiles, and entering search is animated.\nMini player: the cover now has breathing room on the left and around the edges.",
+ "sha256": "b9d3ee4bf2732dec29ef872d376f957860868f4844a6f36011b0979eacfcce8a",
+ "size": 9339736
 }
