@@ -1,7 +1,7 @@
 {
- "version": "1.0.259",
- "notes": "Библиотека: «Треки», «Дискография», «Артисты» и «Плейлисты» оформлены как «Скачано», с поиском внутри раздела.\nПоиск: под плитками больше нет подписей с числами, вход в поиск стал плавным.\nМини-плеер: у обложки появился воздух слева и по краям.",
- "notes_en": "Library: Tracks, Discography, Artists and Playlists now look like Downloaded, with search inside each section.\nSearch: no count lines under the tiles, and entering search is animated.\nMini player: the cover now has breathing room on the left and around the edges.",
- "sha256": "b9d3ee4bf2732dec29ef872d376f957860868f4844a6f36011b0979eacfcce8a",
- "size": 9339736
+ "version": "1.0.260",
+ "notes": "Аккаунт: страница переделана без карточек, карточка доверенного автора убрана, формы раскрываются прямо на странице.\nПоиск: разделы, открытые из поиска и с главной, называются своим именем, а не «Библиотека».\nНастройки: убраны подписи справа у строк. У вкладки «Главная» новый значок.",
+ "notes_en": "Account: the page is rebuilt without cards, the trusted contributor card is gone, and forms open right on the page.\nSearch: sections opened from Search and Home carry their own name instead of Library.\nSettings: rows no longer show a value on the right. The Home tab has a new icon.",
+ "sha256": "3ebc571caa6586957315ac88e1702b55a24e452b39d5fe5a63bf263a5a570110",
+ "size": 9339732
 }
