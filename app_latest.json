@@ -1,7 +1,7 @@
 {
- "version": "1.0.261",
- "notes": "Значки: все значки заменены на открытый набор Phosphor (жирные и закрашенные), лицензия MIT указана в «О приложении».\nОбложки плейлистов: тема и цвет подбираются по названию, а темп треков решает, сколько на обложке света и движения. В окне создания есть «Авто» и шесть цветов.\nАртисты: страница по образцу Apple Music, «Топ треков» страницами по четыре, ряды релизов, «Работали вместе» и «Об артисте». У рядов со стрелкой есть страница «Все».",
- "notes_en": "Icons: every icon is replaced with the open Phosphor set (Bold and Fill), with the MIT licence credited in About.\nPlaylist covers: the name picks a theme and colour, and the tempo of the tracks decides how much light and motion the cover carries. The create sheet offers Auto and six colours.\nArtists: the page now follows Apple Music, with Top tracks in pages of four, release rows, Worked with and About. Rows with an arrow open a full grid page.",
- "sha256": "95f42fab3ee4d788495fcce3c9b12c0cd6a937369d0ec052116bc47ce2cff8ef",
- "size": 9406208
+ "version": "1.0.262",
+ "notes": "Обновление в одно касание: «Проверить обновления» скачивает и ставит новую сборку прямо в приложении. Полоса загрузки, проверка файла, затем окно установки Android. Один раз Android спросит разрешение на установку.\nНичего не качается само: всё начинается с вашего нажатия на «Обновить».",
+ "notes_en": "One-tap updates: Check for updates downloads and installs the new build inside the app. A progress bar, a file check, then Android's install window. Android asks once for permission to install.\nNothing downloads by itself: it all starts when you tap Update.",
+ "sha256": "f55b023b765f66483e52e1fb05969047afd3cb03205a89acb7d9a11e68c99c82",
+ "size": 9422652
 }
