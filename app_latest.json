@@ -1,7 +1,7 @@
 {
- "version": "1.0.262",
- "notes": "Обновление в одно касание: «Проверить обновления» скачивает и ставит новую сборку прямо в приложении. Полоса загрузки, проверка файла, затем окно установки Android. Один раз Android спросит разрешение на установку.\nНичего не качается само: всё начинается с вашего нажатия на «Обновить».",
- "notes_en": "One-tap updates: Check for updates downloads and installs the new build inside the app. A progress bar, a file check, then Android's install window. Android asks once for permission to install.\nNothing downloads by itself: it all starts when you tap Update.",
- "sha256": "f55b023b765f66483e52e1fb05969047afd3cb03205a89acb7d9a11e68c99c82",
+ "version": "1.0.263",
+ "notes": "Новые баннеры на страницах артистов.\nВ каталоге: альбом Löst Memories, сингл SOOQA (feat. lifelessgarments) и исправленный KISS.",
+ "notes_en": "New banners on artist pages.\nIn the catalog: the Löst Memories album, the SOOQA (feat. lifelessgarments) single and a fixed KISS.",
+ "sha256": "10481087baa22513fbef7b6482190a2aa92e2a6ad5360d0aef5316dd48e94164",
  "size": 9422652
 }
