@@ -454,50 +454,107 @@
    "LOW IT"
   ],
   "au": [
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-1.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-2.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-3.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-4.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-5.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-6.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-7.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-8.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-9.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-10.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-11.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-12.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-13.m4a",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-14.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-15.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-16.mp3",
    null,
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-18.mp3",
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-19.mp3",
    null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/lost-memories-21.mp3"
   ],
   "lf": [
+   [
+    -13.8,
+    -3.0
+   ],
+   [
+    -17.5,
+    -0.4
+   ],
+   [
+    -11.2,
+    1.4
+   ],
+   [
+    -8.7,
+    1.1
+   ],
+   [
+    -6.1,
+    2.3
+   ],
+   [
+    -11.7,
+    1.1
+   ],
+   [
+    -5.3,
+    2.4
+   ],
+   [
+    -12.9,
+    -0.6
+   ],
+   [
+    -5.9,
+    2.4
+   ],
+   [
+    -6.1,
+    3.2
+   ],
+   [
+    -14.6,
+    -0.8
+   ],
+   [
+    -8.6,
+    8.3
+   ],
+   [
+    -10.8,
+    1.3
+   ],
+   [
+    -7.9,
+    2.2
+   ],
+   [
+    -16.4,
+    -0.9
+   ],
+   [
+    -13.2,
+    -0.2
+   ],
    null,
+   [
+    -9.6,
+    0.7
+   ],
+   [
+    -13.6,
+    -0.7
+   ],
    null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
+   [
+    -14.3,
+    0.1
+   ]
   ],
   "cover": "https://raw.githubusercontent.com/awkward7777/viperr-clips/main/covers/lost-memories.jpg",
   "h": 220,
@@ -562,7 +619,7 @@
     "p": []
    },
    {
-    "d": 93,
+    "d": 92,
     "a": [
      "9mice"
     ],
@@ -676,10 +733,13 @@
    "SOOQA (feat. lifelessgarments)"
   ],
   "au": [
-   null
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/sooqa-lg-1.m4a"
   ],
   "lf": [
-   null
+   [
+    -6.9,
+    7.4
+   ]
   ],
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/12/a1/ec12a171-e0a9-98bf-24e2-d587f78eb84c/cover.jpg/3000x3000bb.jpg",
   "h": 20,
@@ -707,10 +767,13 @@
    "KISS"
   ],
   "au": [
-   null
+   "https://github.com/awkward7777/viperr-clips/releases/download/audio/39-1.mp3"
   ],
   "lf": [
-   null
+   [
+    -7.7,
+    1.4
+   ]
   ],
   "cover": "https://raw.githubusercontent.com/awkward7777/viperr-clips/main/covers/kiss.jpg",
   "h": 330,
