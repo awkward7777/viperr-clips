@@ -422,5 +422,308 @@
    }
   ],
   "un": true
+ },
+ {
+  "id": "lost-memories",
+  "t": "Löst Memories",
+  "type": "Альбом",
+  "y": 2027,
+  "dt": "2027-01-02",
+  "a": "9mice",
+  "tr": [
+   "РУСИФИКАЦИЯ",
+   "UH!",
+   "STARWALK",
+   "SEXC",
+   "S UMA",
+   "ROULETTE",
+   "PROPAGANDA",
+   "PARAMETR",
+   "PARADOX",
+   "MOWALOLA",
+   "MICE X",
+   "GRUSTNO",
+   "FASHO",
+   "DEFTONES",
+   "CLOSE",
+   "BENIBACHI",
+   "BE REAL",
+   "ALONE",
+   "FAUST",
+   "DEVAT",
+   "LOW IT"
+  ],
+  "au": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "lf": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "cover": "https://raw.githubusercontent.com/awkward7777/viperr-clips/main/covers/lost-memories.jpg",
+  "h": 220,
+  "cr": [
+   {
+    "d": 115,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 134,
+    "a": [
+     "9mice",
+     "KUN KUN"
+    ],
+    "p": []
+   },
+   {
+    "d": 116,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 142,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 136,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 153,
+    "a": [
+     "9mice",
+     "Shyne",
+     "Duke of Harajuku"
+    ],
+    "p": []
+   },
+   {
+    "d": 77,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 84,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 93,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 156,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 120,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 124,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 125,
+    "a": [
+     "9mice",
+     "tweyes!",
+     "Nikitsunami"
+    ],
+    "p": []
+   },
+   {
+    "d": 93,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 124,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   },
+   {
+    "d": 102,
+    "a": [
+     "9mice",
+     "schemelevvv"
+    ],
+    "p": []
+   },
+   {
+    "d": 0,
+    "a": [
+     "9mice",
+     "Lovesomemama"
+    ],
+    "p": []
+   },
+   {
+    "d": 139,
+    "a": [
+     "9mice",
+     "CODE 10"
+    ],
+    "p": []
+   },
+   {
+    "d": 110,
+    "a": [
+     "9mice"
+    ],
+    "p": [
+     "flansie"
+    ]
+   },
+   {
+    "d": 0,
+    "a": [
+     "9mice"
+    ],
+    "p": [
+     "lusi",
+     "ripsqaud"
+    ]
+   },
+   {
+    "d": 107,
+    "a": [
+     "9mice"
+    ],
+    "p": []
+   }
+  ],
+  "un": true
+ },
+ {
+  "id": "sooqa-lg",
+  "t": "SOOQA (feat. lifelessgarments)",
+  "type": "Сингл",
+  "y": 2023,
+  "dt": "2023-12-08",
+  "a": "9mice & lifelessgarments",
+  "tr": [
+   "SOOQA (feat. lifelessgarments)"
+  ],
+  "au": [
+   null
+  ],
+  "lf": [
+   null
+  ],
+  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/12/a1/ec12a171-e0a9-98bf-24e2-d587f78eb84c/cover.jpg/3000x3000bb.jpg",
+  "h": 20,
+  "cr": [
+   {
+    "d": 122,
+    "a": [
+     "9mice",
+     "lifelessgarments"
+    ],
+    "p": [
+     "weluvneon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "39",
+  "t": "KISS",
+  "type": "Сингл",
+  "y": 2023,
+  "dt": "2023-05-28",
+  "a": "Kai Angel & 9mice",
+  "tr": [
+   "KISS"
+  ],
+  "au": [
+   null
+  ],
+  "lf": [
+   null
+  ],
+  "cover": "https://raw.githubusercontent.com/awkward7777/viperr-clips/main/covers/kiss.jpg",
+  "h": 330,
+  "cr": [
+   {
+    "d": 119,
+    "a": [
+     "Kai Angel",
+     "9mice"
+    ],
+    "p": []
+   }
+  ],
+  "ov": true
  }
 ]
