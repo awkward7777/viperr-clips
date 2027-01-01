@@ -30,6 +30,12 @@ for n in sorted(names):
         else: print("no banner:", n)
     except Exception as e:
         print("fail:", n, e)
+# Только то, что годится для высокой шапки: без узких полос, крошечных картинок и вручную отклонённых
+SKIP = {"Shyne", "Nikitsunami", "madk1d", "тёмный принц"}   # не тот человек, логотип, пустой фон, белый фон
+def fits(u):
+    m = re.search(r"\.(\d+)x(\d+)x\d+\.", u)
+    return bool(m) and int(m.group(1)) >= 500 and int(m.group(1)) / int(m.group(2)) <= 2.4
+out = {n: u for n, u in out.items() if n not in SKIP and fits(u)}
 json.dump(out, open("banners.json", "w"), ensure_ascii=False, indent=1)
 # обложка сингла KISS
 for h in api("search?q=" + urllib.parse.quote("Kai Angel 9mice KISS"))["hits"][:8]:
