@@ -1,7 +1,7 @@
 {
- "version": "1.0.263",
- "notes": "Новые баннеры на страницах артистов.\nВ каталоге: альбом Löst Memories, сингл SOOQA (feat. lifelessgarments) и исправленный KISS.",
- "notes_en": "New banners on artist pages.\nIn the catalog: the Löst Memories album, the SOOQA (feat. lifelessgarments) single and a fixed KISS.",
- "sha256": "10481087baa22513fbef7b6482190a2aa92e2a6ad5360d0aef5316dd48e94164",
- "size": 9422652
+ "version": "1.0.264",
+ "notes": "У фитов под названием теперь только гости (feat.).\nНажатие на артистов в плеере открывает список.\nВ «Об артисте» ник вместо счётчиков, у «Неизданного» появилась кнопка «Все».",
+ "notes_en": "Featured songs now show only the guests (feat.) under the title.\nTapping the artists in the player opens a list.\nAbout shows the artist's nickname instead of counts, and Unreleased has a See All button.",
+ "sha256": "7741f568c975244b5148b21696f027c7594132deaeeecdc7eaf8568822dac56d",
+ "size": 9406268
 }
